@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.aashish2604/steroid-mcp",
+  "description": "Local-first recall across Claude Code, Codex, Cursor, Copilot CLI and OpenCode sessions",
+  "title": "Steroid",
+  "websiteUrl": "https://steroidkit.com",
+  "repository": {
+    "url": "https://github.com/steroidkit/steroid-mcp-npm",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@steroidkit/mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

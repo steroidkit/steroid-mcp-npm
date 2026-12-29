@@ -1,0 +1,35 @@
+{
+  "name": "@steroidkit/mcp",
+  "version": "0.1.0",
+  "description": "Local-first recall across Claude Code, Codex, Cursor, Copilot CLI and OpenCode sessions",
+  "mcpName": "io.github.aashish2604/steroid-mcp",
+  "license": "MIT",
+  "homepage": "https://steroidkit.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/steroidkit/steroid-mcp-npm"
+  },
+  "bin": {
+    "steroid-mcp": "./bin/steroid-mcp.js"
+  },
+  "files": [
+    "bin/"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude-code",
+    "codex",
+    "cursor",
+    "coding-agents",
+    "agent-memory"
+  ]
+}
